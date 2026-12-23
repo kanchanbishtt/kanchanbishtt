@@ -1,6 +1,6 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kanchanbishtt&label=Profile%20views&color=ff69b4&style=flat" alt="kanchanbishtt" /> </p>
 
-<h1 align="center">Hi, I'm Kanchan Bisht</h1>
+<h1 align="center" style="color: #FFC0CB;">Hi, I'm Kanchan Bisht</h1>
 <h3 align="center">A Full Stack Developer, dedicated to crafting engaging and user-friendly digital experiences. Email Me at kanchanbisht4u@gmail.com For Collaboration/Project, Freelancing or Anything Else.</h3>
 
 -I’m currently working on **Full Stack Projects.**
